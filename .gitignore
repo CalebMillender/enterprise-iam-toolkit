@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Secrets / credentials
+*.pfx
+*.pem
+*.key
+secrets.json
+appsettings.local.json
+
+# Real data and generated reports (keep only fake sample data in sample-data/)
+reports/*
+!reports/.gitkeep
+*.local.csv
