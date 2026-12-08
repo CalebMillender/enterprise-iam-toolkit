@@ -85,3 +85,6 @@ Enterprise identity and access management toolkit for automated identity auditin
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Lab Notes
+Hands-on labs with full write-ups: **[see all labs →](labs/)**
