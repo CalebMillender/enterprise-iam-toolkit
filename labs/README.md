@@ -12,7 +12,7 @@ All data is synthetic; no real users or employer systems.
 | # | Lab | Skills | Status |
 |---|---|---|---|
 | 01 | [Keycloak setup and riverside realm](lab-01-keycloak-setup/) | Docker, identity provider setup, troubleshooting | ✅ Done |
-| 02 | Test users vs Graph user model | User administration, Microsoft Graph | ⏳ Planned |
+| 02 | [Test users vs Graph user model](lab-02-test-users-graph/) | User administration, Microsoft Graph | ✅ Done |
 | 03 | Build the Riverside directory | Groups, RBAC, admin roles | ⏳ Planned |
 | 04 | SSO with SAML and OIDC | SAML, OpenID Connect, OAuth 2.0 | ⏳ Planned |
 | 05 | Break and fix sign-ins | Sign-in troubleshooting, event logs | ⏳ Planned |
