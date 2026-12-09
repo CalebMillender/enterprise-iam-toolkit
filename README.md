@@ -39,10 +39,10 @@ Enterprise identity and access management toolkit for automated identity auditin
 - [x] Write README and roadmap
 
 ### Phase 2: Lab environment and authentication
-- [ ] Set up an Entra ID test tenant
-- [ ] Create an app registration with least-privilege Graph permissions
-- [ ] Connect with certificate-based authentication (no secrets in code)
-- [ ] Document the setup in `docs/` and `labs/`
+- [x] Set up an Entra ID test tenant
+- [x] Create an app registration with least-privilege Graph permissions
+- [x] Connect with certificate-based authentication (no secrets in code)
+- [x] Document the setup in `docs/` and `labs/`
 
 ### Phase 3: Identity auditing
 - [ ] Stale account report (no sign-in for 90+ days)
